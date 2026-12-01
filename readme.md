@@ -6,11 +6,11 @@ A personal collection of interesting, unusual, useful, and sometimes crazy links
 
 | Category | Description |
 |---|---|
+| 📚 [Learning Resources](Learning-Resources.md) | Learning platforms and educational resources |
 | 🔐 [Cybersecurity](Cybersecurity.md) | Cybersecurity websites and resources |
 | 🔍 [OSINT](OSINT.md) | Open-source intelligence resources |
 | 🌐 [Interesting Websites](Interesting-Websites.md) | Unique and unusual websites |
 | 🛠️ [Online Tools](Online-Tools.md) | Useful online tools |
-| 📚 [Learning Resources](Learning-Resources.md) | Learning platforms and educational resources |
 | 🤯 [Random Findings](Random-Findings.md) | Other interesting discoveries |
 
 ## 🎯 Purpose
